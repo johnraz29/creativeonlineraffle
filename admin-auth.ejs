@@ -1,0 +1,15 @@
+<h2>Admin Panel Verification</h2>
+
+<% if (messages.error && messages.error.length) { %>
+  <p style="color:red"><%= messages.error[0] %></p>
+<% } %>
+
+<form method="POST" action="/admin-auth">
+  <input
+    type="password"
+    name="password"
+    placeholder="Admin panel password"
+    required
+  />
+  <button type="submit">Verify</button>
+</form>
